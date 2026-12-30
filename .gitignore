@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated SQLite runtime database (auto-built from data/raw/ on startup)
+data/*.db
+data/*.db-wal
+data/*.db-shm
