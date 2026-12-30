@@ -1,0 +1,64 @@
+invoice_id,order_id,carrier_code,invoice_date,invoiced_amount,currency,invoice_status,notes
+INV-2001,ORD-1001,Vector Express,24/12/2026,USD 253.34,,Issued,Standard freight bill
+INV-2002,ORD-1002,NSC,25-Dec-2026,"€165,60",EUR,Issued,Standard freight bill
+INV-2003,ORD-1003,METRO,2026-12-26,£228.06,GBP,Issued,Standard freight bill
+INV-2004,ORD-1004,Apex Freight,27/12/2026,"₹52,580",INR,Issued,Standard freight bill
+INV-2005,ORD-1005,VEX,28-Dec-2026,CAD 289.32,,Issued,Standard freight bill
+INV-2006,ORD-1006,NORTH,2026-12-23,246.33,USD,Issued,Standard freight bill
+INV-2007,ORD-1007,MetroParcel,24/12/2026,$318.01,USD,Issued,Standard freight bill
+INV-2008,ORD-1008,APX,25-Dec-2026,USD 580.29,,Issued,Standard freight bill
+INV-2009,ORD-1009,VECT,2026-12-26,"€130,92",EUR,Issued,Standard freight bill
+INV-2010,ORD-1010,NorthStar Cargo,27/12/2026,£210.06,GBP,Issued,Standard freight bill
+INV-2011,ORD-1011,MPR,28-Dec-2026,"₹22,119",INR,Issued,Standard freight bill
+INV-2012,ORD-1012,APEX,2026-12-23,CAD 608.62,,Issued,Standard freight bill
+INV-2013,ORD-1013,Vector Express,24/12/2026,182.22,USD,Issued,Standard freight bill
+INV-2014,ORD-1014,NSC,25-Dec-2026,$205.55,USD,Issued,Standard freight bill
+INV-2015,ORD-1015,METRO,2026-12-26,USD 156.82,,Issued,Standard freight bill
+INV-2016,ORD-1016,Apex Freight,27/12/2026,"€405,19",EUR,Issued,Standard freight bill
+INV-2017,ORD-1017,VEX,28-Dec-2026,£231.76,GBP,Issued,Standard freight bill
+INV-2018,ORD-1018,NORTH,2026-12-23,"₹17,551",INR,Issued,Standard freight bill
+INV-2019,ORD-1019,MetroParcel,24/12/2026,CAD 232.23,,Issued,Standard freight bill
+INV-2020,ORD-1020,APX,25-Dec-2026,666.89,USD,Issued,Standard freight bill
+INV-2021,ORD-1021,VECT,2026-12-26,$170.14,USD,Issued,Standard freight bill
+INV-2022,ORD-1022,NorthStar Cargo,27/12/2026,USD 243.00,,Issued,Standard freight bill
+INV-2023,ORD-1023,MPR,28-Dec-2026,"€143,31",EUR,Issued,Standard freight bill
+INV-2024,ORD-1024,APEX,2026-12-23,£510.86,GBP,Issued,Standard freight bill
+INV-2025,ORD-1025,Vector Express,24/12/2026,"₹21,547",INR,Issued,Standard freight bill
+INV-2026,ORD-1026,NSC,25-Dec-2026,CAD 436.52,,Issued,Standard freight bill
+INV-2027,ORD-1027,METRO,2026-12-26,241.78,USD,Issued,Standard freight bill
+INV-2028,ORD-1028,Apex Freight,27/12/2026,$467.70,USD,Issued,Standard freight bill
+INV-2029,ORD-1029,VEX,28-Dec-2026,USD 219.29,,Issued,Standard freight bill
+INV-2030,ORD-1030,NORTH,2026-12-23,"€255,00",EUR,Issued,Standard freight bill
+INV-2031,ORD-1031,MetroParcel,24/12/2026,£193.66,GBP,Issued,Standard freight bill
+INV-2032,ORD-1032,APX,25-Dec-2026,"₹59,958",INR,Issued,Standard freight bill
+INV-2033,ORD-1033,VECT,2026-12-26,CAD 378.60,,Issued,Standard freight bill
+INV-2034,ORD-1034,NorthStar Cargo,27/12/2026,246.24,USD,Issued,Standard freight bill
+INV-2035,ORD-1035,MPR,28-Dec-2026,$267.47,USD,Issued,Standard freight bill
+INV-2036,ORD-1036,APEX,2026-12-23,USD 704.81,,Issued,Standard freight bill
+INV-2037,ORD-1037,Vector Express,24/12/2026,"€156,81",EUR,Issued,Standard freight bill
+INV-2038,ORD-1038,NSC,25-Dec-2026,£224.06,GBP,Issued,Standard freight bill
+INV-2039,ORD-1039,APEX,2026-12-26,"₹52,154",INR,Issued,Standard freight bill
+INV-2040,ORD-1040,Apex Freight,27/12/2026,CAD 838.74,,Issued,Standard freight bill
+INV-2041,ORD-1041,VEX,28-Dec-2026,670.32,USD,Issued,Standard freight bill
+INV-2042,ORD-1042,VECT,2026-12-23,$155.72,USD,Issued,Standard freight bill
+INV-2043,ORD-1043,NorthStar Cargo,24/12/2026,USD 285.97,,Issued,Standard freight bill
+INV-2044,ORD-1044,APX,25-Dec-2026,"€458,05",EUR,Issued,Standard freight bill
+INV-2045,ORD-1046,Vector Express,28/12/2026,"₹57,189",INR,Issued,Advance freight bill
+INV-2046,ORD-1048,APEX,2026-12-29,498.65,USD,Issued,Advance freight bill
+INV-2047,ORD-1050,NSC,29-Dec-2026,USD 201.92,,Issued,Advance freight bill
+INV-2048,ORD-1051,APEX,26-Dec-2026,"€1.772,28",EUR,Issued,Includes unapproved fuel/peak surcharge
+INV-2049,ORD-1052,Apex Freight,2026-12-27,£1459.02,GBP,Issued,Includes unapproved fuel/peak surcharge
+INV-2050,ORD-1053,VEX,28/12/2026,"₹74,214",INR,Issued,Includes unapproved fuel/peak surcharge
+INV-2051,ORD-1054,NORTH,23-Dec-2026,CAD 881.96,,Issued,Includes unapproved fuel/peak surcharge
+INV-2052,ORD-1055,Apex Freight,23/12/2026,776.67,USD,Issued,Original freight bill
+INV-2053,ORD-1055,Apex Freight,24-Dec-2026,"€719,14",EUR,Issued,Re-billed EDI batch
+INV-2054,ORD-1056,APX,24-Dec-2026,$483.90,USD,Issued,Original freight bill
+INV-2055,ORD-1056,APX,2026-12-25,£384.05,GBP,Issued,Re-billed EDI batch
+INV-2056,ORD-1057,VECT,2026-12-26,USD 320.47,,Issued,Billed after ERP cancellation
+INV-2057,ORD-1059,MPR,28-Dec-2026,£126.08,GBP,Issued,Standard freight bill
+INV-2058,ORD-1060,VECT,2026-12-23,"₹48,773",INR,Issued,Standard freight bill
+INV-2059,ORD-9001,APEX,26/12/2026,$845.00,USD,Issued,Unmatched carrier charge (no ERP order)
+INV-2060,ORD-9003,VECT,2026-12-27,"€480,00",EUR,Issued,Legacy order reference missing from ERP
+INV-BAD-01,ORD-1007,APEX,2026-12-24,500.00,XYZ,Issued,Unknown currency code
+INV-BAD-02,ORD-1012,NORTH,2026-12-24,-125.00,USD,Issued,Corrupted sign on standard invoice
+INV-BAD-03,ORD-1015,UNKNOWN_CR,2026-12-24,$290.00,USD,Issued,Unmapped carrier code

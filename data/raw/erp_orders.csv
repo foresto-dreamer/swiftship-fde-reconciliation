@@ -1,0 +1,67 @@
+order_id,customer_name,customer_tier,carrier_code,order_date,promised_delivery_date,order_value,contracted_rate,currency,erp_status
+ORD-1001,Blueleaf Goods,Standard,Vector Express,19/12/2026,23-Dec-2026,"$2,354.52",USD 253.34,USD,Delivered
+ORD-1002,Kestrel Electronics,Standard,NSC,20-Dec-2026,2026-12-24,"$1,976.18",$178.85,USD,Delivered
+ORD-1003,Summit Hardware,Standard,METRO,2026-12-21,25/12/2026,"$1,787.62",USD 287.35,USD,Delivered
+ORD-1004,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$5,985.82",$630.96,USD,Delivered
+ORD-1005,Riverstone Supply,Standard,VEX,23-Dec-2026,2026-12-27,$928.93,USD 211.55,USD,Delivered
+ORD-1006,BrightPath Office,Standard,NORTH,2026-12-18,22/12/2026,2070.35,$246.33,USD,Delivered
+ORD-1007,CedarWorks Home,Standard,MetroParcel,19/12/2026,23-Dec-2026,"$1,753.08",USD 318.01,USD,Delivered
+ORD-1008,Cobalt Robotics,Enterprise,APX,20-Dec-2026,2026-12-24,"$4,415.45",$580.29,USD,Delivered
+ORD-1009,Blueleaf Goods,Standard,VECT,2026-12-21,25/12/2026,"$1,007.65",USD 141.39,USD,Delivered
+ORD-1010,Kestrel Electronics,Standard,NorthStar Cargo,22/12/2026,26-Dec-2026,"$1,706.77",$264.32,USD,Delivered
+ORD-1011,Summit Hardware,Standard,MPR,23-Dec-2026,2026-12-27,"$1,686.51",USD 265.43,USD,Delivered
+ORD-1012,ApexMed Devices,Enterprise,APEX,2026-12-18,22/12/2026,"$4,163.26",$444.29,USD,Delivered
+ORD-1013,Riverstone Supply,Standard,Vector Express,19/12/2026,23-Dec-2026,2086.93,USD 182.22,USD,Delivered
+ORD-1014,BrightPath Office,Standard,NSC,20-Dec-2026,2026-12-24,"$1,858.88",$205.55,USD,Delivered
+ORD-1015,CedarWorks Home,Standard,METRO,2026-12-21,25/12/2026,"$2,805.84",USD 156.36,USD,Delivered
+ORD-1016,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$4,106.55",$437.61,USD,Delivered
+ORD-1017,Blueleaf Goods,Standard,VEX,23-Dec-2026,2026-12-27,"$1,831.84",USD 292.02,USD,Delivered
+ORD-1018,Kestrel Electronics,Standard,NORTH,2026-12-18,22/12/2026,"$1,492.43",$210.61,USD,Delivered
+ORD-1019,Summit Hardware,Standard,MetroParcel,19/12/2026,23-Dec-2026,"$2,298.46",USD 169.53,USD,Delivered
+ORD-1020,Cobalt Robotics,Enterprise,APX,20-Dec-2026,2026-12-24,4486.47,$667.01,USD,Delivered
+ORD-1021,Riverstone Supply,Standard,VECT,2026-12-21,25/12/2026,"$2,035.06",USD 170.14,USD,Delivered
+ORD-1022,BrightPath Office,Standard,NorthStar Cargo,22/12/2026,26-Dec-2026,"$1,291.10",$243.00,USD,Delivered
+ORD-1023,CedarWorks Home,Standard,MPR,23-Dec-2026,2026-12-27,"$2,521.19",USD 154.77,USD,Delivered
+ORD-1024,ApexMed Devices,Enterprise,APEX,2026-12-18,22/12/2026,"$5,483.21",$643.68,USD,Delivered
+ORD-1025,Blueleaf Goods,Standard,Vector Express,19/12/2026,23-Dec-2026,"$1,002.51",USD 258.24,USD,Delivered
+ORD-1026,Kestrel Electronics,Standard,NSC,20-Dec-2026,2026-12-24,$896.28,$318.66,USD,Delivered
+ORD-1027,Summit Hardware,Standard,METRO,2026-12-21,25/12/2026,896.54,USD 241.78,USD,Delivered
+ORD-1028,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$6,620.89",$467.70,USD,Delivered
+ORD-1029,Riverstone Supply,Standard,VEX,23-Dec-2026,2026-12-27,"$1,037.61",USD 219.29,USD,Delivered
+ORD-1030,BrightPath Office,Standard,NORTH,2026-12-18,22/12/2026,"$1,684.21",$275.45,USD,Delivered
+ORD-1031,CedarWorks Home,Standard,MetroParcel,19/12/2026,23-Dec-2026,"$1,933.12",USD 244.01,USD,Delivered
+ORD-1032,Cobalt Robotics,Enterprise,APX,20-Dec-2026,2026-12-24,"$4,525.08",$719.49,USD,Delivered
+ORD-1033,Blueleaf Goods,Standard,VECT,2026-12-21,25/12/2026,"$2,814.65",USD 276.38,USD,Delivered
+ORD-1034,Kestrel Electronics,Standard,NorthStar Cargo,22/12/2026,26-Dec-2026,1663.93,$246.24,USD,Delivered
+ORD-1035,Summit Hardware,Standard,MPR,23-Dec-2026,2026-12-27,"$1,136.54",USD 267.73,USD,Delivered
+ORD-1036,ApexMed Devices,Enterprise,APEX,2026-12-18,22/12/2026,"$4,583.25",$704.81,USD,Delivered
+ORD-1037,Riverstone Supply,Standard,Vector Express,19/12/2026,23-Dec-2026,"$1,726.27",USD 169.36,USD,Delivered
+ORD-1038,BrightPath Office,Standard,NSC,20-Dec-2026,2026-12-24,"$1,221.33",$282.31,USD,Delivered
+ORD-1039,Helios Energy,Enterprise,APEX,2026-12-21,25/12/2026,"$8,908.38",USD 625.85,USD,Delivered
+ORD-1040,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$8,653.12",$612.43,USD,Delivered
+ORD-1041,Ironclad Manufacturing,Enterprise,VEX,23-Dec-2026,2026-12-27,9518.47,USD 670.32,USD,Delivered
+ORD-1042,Kestrel Electronics,Standard,VECT,2026-12-18,22/12/2026,"$2,295.34",$155.72,USD,Delivered
+ORD-1043,Summit Hardware,Standard,NorthStar Cargo,19/12/2026,23-Dec-2026,"$1,303.36",USD 285.97,USD,Delivered
+ORD-1044,Cobalt Robotics,Enterprise,APX,20-Dec-2026,2026-12-24,"$5,108.42",$494.69,USD,Delivered
+ORD-1045,Helios Energy,Enterprise,APEX,2026-12-21,27/12/2026,"$6,386.91",USD 848.16,USD,Shipped
+ORD-1046,Northbridge Pharma,Enterprise,Vector Express,21/12/2026,27-Dec-2026,"$8,869.80",$686.27,USD,Shipped
+ORD-1047,CedarWorks Home,Standard,NSC,21-Dec-2026,2026-12-27,"$2,714.52",USD 201.33,USD,Shipped
+ORD-1048,ApexMed Devices,Enterprise,APEX,2026-12-26,01/01/2027,6136.27,$498.65,USD,Shipped
+ORD-1049,Blueleaf Goods,Standard,Vector Express,26/12/2026,01-Jan-2027,"$1,354.05",USD 268.69,USD,Shipped
+ORD-1050,Kestrel Electronics,Standard,NSC,26-Dec-2026,2027-01-01,"$1,656.98",$201.92,USD,Shipped
+ORD-1051,Helios Energy,Enterprise,APEX,2026-12-21,25/12/2026,"$5,887.54",USD 494.06,USD,Delivered
+ORD-1052,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$5,696.29",$653.37,USD,Delivered
+ORD-1053,Riverstone Supply,Standard,VEX,23-Dec-2026,2026-12-27,"$1,325.85",USD 250.57,USD,Delivered
+ORD-1054,BrightPath Office,Standard,NORTH,2026-12-18,22/12/2026,"$2,678.68",$158.83,USD,Delivered
+ORD-1055,Meridian Biotech,Enterprise,Apex Freight,19/12/2026,23-Dec-2026,6262.35,USD 776.67,USD,Delivered
+ORD-1056,Cobalt Robotics,Enterprise,APX,20-Dec-2026,2026-12-24,"$5,338.86",$483.90,USD,Delivered
+ORD-1057,Blueleaf Goods,Standard,VECT,2026-12-21,25/12/2026,"$1,172.97",USD 320.47,USD,Cancelled
+ORD-1058,Kestrel Electronics,Standard,NorthStar Cargo,22/12/2026,26-Dec-2026,"$1,170.86",$326.30,USD,Cancelled
+ORD-1059,Summit Hardware,Standard,MPR,23-Dec-2026,2026-12-27,"$1,124.96",USD 158.86,USD,Delivered
+ORD-1060,ApexMed Devices,Enterprise,VECT,2026-12-18,22/12/2026,"$7,680.77",$585.10,USD,Delivered
+ORD-1004,Northbridge Pharma,Enterprise,Apex Freight,22/12/2026,26-Dec-2026,"$5,985.82",$630.96,USD,Delivered
+ORD-1012,ApexMed Devices,Enterprise,APEX,2026-12-18,22/12/2026,"$4,163.26",$444.29,USD,Delivered
+ORD-8801,Kestrel Electronics,Standard,,2026-12-18,2026-12-22,"$1,450.00",$210.00,USD,Open
+ORD-8802,Helios Energy,Enterprise,APEX,2026-13-45,2026-12-26,"$5,100.00",$490.00,USD,Shipped
+ORD-8803,Blueleaf Goods,Standard,METRO,20/12/2026,24/12/2026,TBD,$195.00,USD,Open
+ORD-8804,CedarWorks Home,Gold,VECT,2026-12-19,2026-12-23,"$1,800.00",$220.00,USD,Open
