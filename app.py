@@ -583,6 +583,118 @@ with tab_main:
                 unsafe_allow_html=True,
             )
 
+    st.write("")
+    with st.expander(f"Browse / Search All {erp_count} ERP Orders (including clean orders like ORD-1002)", expanded=False):
+        conn = get_connection(DB_PATH)
+        try:
+            all_orders_df = pd.read_sql_query(
+                """
+                SELECT
+                    o.order_id,
+                    o.customer_name,
+                    o.customer_tier,
+                    o.carrier_code,
+                    o.erp_status,
+                    o.promised_delivery_ts,
+                    o.contracted_rate_usd,
+                    COUNT(e.exception_id) AS exc_count
+                FROM erp_orders o
+                LEFT JOIN exceptions e ON e.order_id = o.order_id
+                GROUP BY o.order_id
+                ORDER BY o.order_id ASC
+                """,
+                conn,
+            )
+            if not all_orders_df.empty:
+                order_options = all_orders_df["order_id"].tolist()
+                default_ord_idx = order_options.index("ORD-1002") if "ORD-1002" in order_options else 0
+                lookup_oid = st.selectbox(
+                    "Search or pick any ERP order ID:",
+                    options=order_options,
+                    index=default_ord_idx,
+                    format_func=lambda oid: (
+                        f"{oid} — "
+                        f"{'Clean (0 exceptions)' if int(all_orders_df.loc[all_orders_df['order_id']==oid, 'exc_count'].values[0]) == 0 else str(int(all_orders_df.loc[all_orders_df['order_id']==oid, 'exc_count'].values[0])) + ' exception(s)'}"
+                    ),
+                    key="clean_order_lookup",
+                )
+                l_row = all_orders_df[all_orders_df["order_id"] == lookup_oid].iloc[0]
+                l_exc_count = int(l_row["exc_count"])
+                if l_exc_count == 0:
+                    st.success(f"`{lookup_oid}` ({l_row['customer_name']}, {l_row['customer_tier']}, {_carrier_label(l_row['carrier_code'])}) — **Clean: 0 exceptions** · Promised `{l_row['promised_delivery_ts']}` · Contracted {_fmt_usd(float(l_row['contracted_rate_usd']))}")
+                else:
+                    st.warning(f"`{lookup_oid}` ({l_row['customer_name']}, {l_row['customer_tier']}, {_carrier_label(l_row['carrier_code'])}) — **Flagged: {l_exc_count} exception(s)** (see table above).")
+
+                l_trk = conn.execute(
+                    """
+                    SELECT rowid, event_id, status, event_ts, location
+                    FROM tracking_events
+                    WHERE order_id = ?
+                    ORDER BY event_ts ASC, event_id ASC
+                    """,
+                    (lookup_oid,),
+                ).fetchall()
+                l_inv = conn.execute(
+                    """
+                    SELECT invoice_id, invoice_date, invoiced_raw, invoiced_currency, invoiced_usd, invoice_status
+                    FROM invoices
+                    WHERE order_id = ?
+                    ORDER BY invoice_date ASC, invoice_id ASC
+                    """,
+                    (lookup_oid,),
+                ).fetchall()
+
+                lc1, lc2 = st.columns([1.4, 1.0])
+                with lc1:
+                    st.markdown("**Tracking Events (sorted by `event_ts`)**")
+                    if l_trk:
+                        rowids = [r["rowid"] for r in l_trk]
+                        arrived_out_of_order = rowids != sorted(rowids)
+                        # Map rowid ascending to 1..N arrival position inside raw feed.
+                        arrival_rank = {rid: pos for pos, rid in enumerate(sorted(rowids), start=1)}
+                        st.dataframe(
+                            pd.DataFrame(
+                                [
+                                    {
+                                        "Feed Arrival #": arrival_rank[r["rowid"]],
+                                        "Event Time (UTC)": r["event_ts"],
+                                        "Status": r["status"],
+                                        "Location": r["location"] or "—",
+                                        "Event ID": r["event_id"],
+                                    }
+                                    for r in l_trk
+                                ]
+                            ),
+                            width="stretch",
+                            hide_index=True,
+                        )
+                        if arrived_out_of_order and l_exc_count == 0:
+                            st.caption("Notice **Feed Arrival #** arrived out of order — sorted safely by `event_ts`, so **no false conflict** was raised.")
+                    else:
+                        st.caption("No tracking events recorded.")
+                with lc2:
+                    st.markdown("**Billing Invoice(s)**")
+                    if l_inv:
+                        st.dataframe(
+                            pd.DataFrame(
+                                [
+                                    {
+                                        "Invoice ID": r["invoice_id"],
+                                        "Raw Amount": f"{r['invoiced_raw']} ({r['invoiced_currency']})",
+                                        "USD": f"${r['invoiced_usd']:,.2f}",
+                                        "Status": r["invoice_status"],
+                                    }
+                                    for r in l_inv
+                                ]
+                            ),
+                            width="stretch",
+                            hide_index=True,
+                        )
+                    else:
+                        st.caption("No invoice recorded.")
+        finally:
+            conn.close()
+
 # ==============================================================================
 # TAB 2: ROOT CAUSES & READY-TO-SEND EMAILS (WITH DB GROUNDING CHECKS)
 # ==============================================================================
