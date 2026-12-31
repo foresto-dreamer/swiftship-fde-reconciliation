@@ -3,6 +3,7 @@
 An idempotent, deterministic data reconciliation pipeline and public 1-screen Streamlit dashboard built for the AntBox Forward Deployed Engineer take-home assignment.
 
 **Live Dashboard:** [https://swiftship-fde-reconciliation.streamlit.app/](https://swiftship-fde-reconciliation.streamlit.app/) *(no login, no API key required)*  
+**Walkthrough Video:** [Watch 2–3 min Customer Walkthrough (Google Drive)](https://drive.google.com/file/d/1ININD2khCleuVi6YKJNyOqTgBeBsXpoC/view?usp=sharing)  
 **VP of Operations Handover Pack:** [`CUSTOMER_HANDOVER.md`](./CUSTOMER_HANDOVER.md)
 
 ## What This Solves
@@ -92,6 +93,7 @@ streamlit run app.py
 - **Edit & Replay** a quarantined record directly in the UI (`Quarantine & Replay` tab)
 - **Simulate dirty feed** button including an ERP batch with renamed columns (`Pipeline & Audit Log` tab)
 - **Approve Dispute / Mark Resolved / Escalate** workflow actions persisted to SQLite `audit_log`
+- **Customer walkthrough video** linked above and in the submission form
 
 ## Email Grounding Check
 
